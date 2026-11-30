@@ -1,4 +1,4 @@
-package com.rayhan889.simbanking.config;
+package com.rayhan889.simbanking.infrastructure.configuration;
 
 import java.nio.charset.StandardCharsets;
 
@@ -6,6 +6,7 @@ import javax.crypto.SecretKey;
 import javax.crypto.spec.SecretKeySpec;
 
 import com.nimbusds.jose.jwk.source.ImmutableSecret;
+import com.rayhan889.simbanking.shared.constant.JwtClaims;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -29,18 +30,18 @@ public class JwtKeyConfig {
     }
 
     @Bean
-    SecretKey jwtSigningKey() {
+    public SecretKey jwtSigningKey() {
         byte[] material = properties.secret().getBytes(StandardCharsets.UTF_8);
         return new SecretKeySpec(material, HMAC_ALGORITHM);
     }
 
     @Bean
-    JwtEncoder jwtEncoder(SecretKey jwtSigningKey) {
+    public JwtEncoder jwtEncoder(SecretKey jwtSigningKey) {
         return new NimbusJwtEncoder(new ImmutableSecret<>(jwtSigningKey));
     }
 
     @Bean
-    JwtDecoder jwtDecoder(SecretKey jwtSigningKey) {
+    public JwtDecoder jwtDecoder(SecretKey jwtSigningKey) {
         NimbusJwtDecoder decoder = NimbusJwtDecoder.withSecretKey(jwtSigningKey)
                 .macAlgorithm(MacAlgorithm.HS256)
                 .build();

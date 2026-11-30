@@ -1,4 +1,4 @@
-package com.rayhan889.simbanking.shared;
+package com.rayhan889.simbanking.application.filter;
 
 import java.io.IOException;
 import java.util.UUID;

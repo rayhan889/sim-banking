@@ -1,4 +1,4 @@
-package com.rayhan889.simbanking.config;
+package com.rayhan889.simbanking.infrastructure.configuration;
 
 import java.time.Duration;
 

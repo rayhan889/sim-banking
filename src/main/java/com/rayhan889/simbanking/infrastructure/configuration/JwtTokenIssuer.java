@@ -1,11 +1,12 @@
-package com.rayhan889.simbanking.config;
+package com.rayhan889.simbanking.infrastructure.configuration;
 
 import java.time.Clock;
 import java.time.Instant;
 import java.util.List;
 import java.util.UUID;
 
-import com.rayhan889.simbanking.shared.Actor;
+import com.rayhan889.simbanking.core.domain.Actor;
+import com.rayhan889.simbanking.shared.constant.JwtClaims;
 import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
 import org.springframework.security.oauth2.jwt.JwsHeader;
 import org.springframework.security.oauth2.jwt.JwtClaimsSet;

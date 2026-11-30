@@ -1,7 +1,7 @@
-package com.rayhan889.simbanking.config;
+package com.rayhan889.simbanking.application.handler;
 
-import com.rayhan889.simbanking.shared.ApiException;
-import com.rayhan889.simbanking.shared.ErrorCode;
+import com.rayhan889.simbanking.shared.exception.ApiException;
+import com.rayhan889.simbanking.shared.exception.ErrorCode;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.beans.factory.annotation.Qualifier;

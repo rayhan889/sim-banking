@@ -1,4 +1,4 @@
-package com.rayhan889.simbanking.shared;
+package com.rayhan889.simbanking.shared.exception;
 
 import org.springframework.http.HttpStatus;
 
