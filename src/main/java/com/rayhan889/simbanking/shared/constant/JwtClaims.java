@@ -1,4 +1,4 @@
-package com.rayhan889.simbanking.config;
+package com.rayhan889.simbanking.shared.constant;
 
 public final class JwtClaims {
 

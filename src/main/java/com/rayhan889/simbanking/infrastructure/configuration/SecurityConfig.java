@@ -1,5 +1,8 @@
-package com.rayhan889.simbanking.config;
+package com.rayhan889.simbanking.infrastructure.configuration;
 
+import com.rayhan889.simbanking.application.handler.ApiAccessDeniedHandler;
+import com.rayhan889.simbanking.application.handler.ApiAuthenticationEntryPoint;
+import com.rayhan889.simbanking.shared.util.RoleJwtAuthenticationConverter;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;

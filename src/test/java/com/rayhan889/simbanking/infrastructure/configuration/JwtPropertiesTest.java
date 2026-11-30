@@ -1,9 +1,10 @@
-package com.rayhan889.simbanking.config;
+package com.rayhan889.simbanking.infrastructure.configuration;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
 import java.time.Duration;
 
+import com.rayhan889.simbanking.TestTokens;
 import jakarta.validation.Validation;
 import jakarta.validation.Validator;
 import org.junit.jupiter.api.Test;

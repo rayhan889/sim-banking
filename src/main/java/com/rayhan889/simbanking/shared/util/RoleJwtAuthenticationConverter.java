@@ -1,5 +1,6 @@
-package com.rayhan889.simbanking.config;
+package com.rayhan889.simbanking.shared.util;
 
+import com.rayhan889.simbanking.shared.constant.JwtClaims;
 import org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationConverter;
 import org.springframework.security.oauth2.server.resource.authentication.JwtGrantedAuthoritiesConverter;
 

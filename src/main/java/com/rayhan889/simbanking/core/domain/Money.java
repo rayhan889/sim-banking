@@ -1,6 +1,9 @@
-package com.rayhan889.simbanking.shared;
+package com.rayhan889.simbanking.core.domain;
 
 import java.util.regex.Pattern;
+
+import com.rayhan889.simbanking.shared.exception.ApiException;
+import com.rayhan889.simbanking.shared.exception.ErrorCode;
 
 public record Money(long minorUnits, String currency) {
 

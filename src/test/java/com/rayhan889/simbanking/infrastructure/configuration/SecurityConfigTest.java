@@ -1,4 +1,4 @@
-package com.rayhan889.simbanking.config;
+package com.rayhan889.simbanking.infrastructure.configuration;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
@@ -11,7 +11,11 @@ import java.time.Instant;
 import java.util.List;
 import java.util.UUID;
 
-import com.rayhan889.simbanking.shared.GlobalExceptionHandler;
+import com.rayhan889.simbanking.TestTokens;
+import com.rayhan889.simbanking.application.handler.ApiAccessDeniedHandler;
+import com.rayhan889.simbanking.application.handler.ApiAuthenticationEntryPoint;
+import com.rayhan889.simbanking.application.handler.GlobalExceptionHandler;
+import com.rayhan889.simbanking.shared.constant.JwtClaims;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
